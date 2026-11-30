@@ -61,7 +61,7 @@ index 1859c7c..7ca2c8b 100644
  			system.fs.copy {
  				from file("${projectDir}/docker/${variant}/Dockerfile")
 diff --git a/docker/jdk25/Dockerfile b/docker/jdk25/Dockerfile
-index 51192bf..e268c10 100644
+index 1f10b7c..bb1be3b 100644
 --- a/docker/jdk25/Dockerfile
 +++ b/docker/jdk25/Dockerfile
 @@ -56,9 +56,15 @@ WORKDIR /opt/teku
@@ -81,7 +81,7 @@ index 51192bf..e268c10 100644
  ENV TEKU_VALIDATOR_API_INTERFACE="0.0.0.0"
  ENV TEKU_METRICS_INTERFACE="0.0.0.0"
 diff --git a/docker/jdk27/Dockerfile b/docker/jdk27/Dockerfile
-index 3a74bfe..75c65c5 100644
+index 4a4ba82..9b7f6d3 100644
 --- a/docker/jdk27/Dockerfile
 +++ b/docker/jdk27/Dockerfile
 @@ -55,9 +55,15 @@ WORKDIR /opt/teku
@@ -418,7 +418,7 @@ index 08c4734..060cafb 100644
    }
  }
 diff --git a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
-index 433c6f1..f9650fd 100644
+index 62fd6c9..e39171a 100644
 --- a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 +++ b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 @@ -70,6 +70,7 @@ import tech.pegasys.teku.dataproviders.lookup.BlindedExecutionPayloadProvider;
@@ -429,7 +429,7 @@ index 433c6f1..f9650fd 100644
  import tech.pegasys.teku.ethereum.events.ExecutionClientEventsChannel;
  import tech.pegasys.teku.ethereum.events.SlotEventsChannel;
  import tech.pegasys.teku.ethereum.execution.types.Eth1Address;
-@@ -2156,6 +2157,9 @@ public class BeaconChainController extends Service implements BeaconChainControl
+@@ -2162,6 +2163,9 @@ public class BeaconChainController extends Service implements BeaconChainControl
        return;
      }
  
@@ -439,7 +439,7 @@ index 433c6f1..f9650fd 100644
      DiscoveryConfig discoveryConfig = beaconConfig.p2pConfig().getDiscoveryConfig();
      final Optional<Integer> maybeUdpPort =
          discoveryConfig.isDiscoveryEnabled()
-@@ -2772,6 +2776,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
+@@ -2778,6 +2782,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
          genesisState.getGenesisTime());
    }
  
