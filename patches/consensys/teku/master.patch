@@ -1,8 +1,8 @@
 diff --git a/build.gradle b/build.gradle
-index dc71021..cb3d4c6 100644
+index 85e68e3..2e93d66 100644
 --- a/build.gradle
 +++ b/build.gradle
-@@ -952,6 +952,28 @@ tasks.register('localDocker') {
+@@ -955,6 +955,28 @@ tasks.register('localDocker') {
  			from file("${projectDir}/docker/${dockerJdkVariants[0]}/Dockerfile")
  			into(dockerBuildDir)
  		}
@@ -31,7 +31,7 @@ index dc71021..cb3d4c6 100644
  		system.executor.exec {
  			def image = "${localDockerImage}:${dockerBuildVersion}-${dockerJdkVariants[0]}${commitHashTag}"
  			workingDir dockerBuildDir
-@@ -993,6 +1015,28 @@ tasks.register('distDocker')  {
+@@ -996,6 +1018,28 @@ tasks.register('distDocker')  {
  	doLast {
  		def includeCommitHashInDockerTag = project.hasProperty('includeCommitHashInDockerTag') && project.property('includeCommitHashInDockerTag').toBoolean()
  		def commitHashTag = includeCommitHashInDockerTag ? '-' + gitCommitHashShort() : ''
@@ -485,10 +485,10 @@ index 1733aff..b2ed9a3 100644
      UInt64 genesisTime = recentChainData.getGenesisTime();
      UInt64 currentTime = timeProvider.getTimeInSeconds();
 diff --git a/settings.gradle b/settings.gradle
-index 943df07..4dbf450 100644
+index 26eaec8..edfca99 100644
 --- a/settings.gradle
 +++ b/settings.gradle
-@@ -47,6 +47,7 @@ include 'infrastructure:yaml'
+@@ -48,6 +48,7 @@ include 'infrastructure:yaml'
  include 'networking:eth2'
  include 'networking:nat'
  include 'networking:p2p'
@@ -497,7 +497,7 @@ index 943df07..4dbf450 100644
  include 'services:executionlayer'
  include 'services:powchain'
 diff --git a/teku/build.gradle b/teku/build.gradle
-index 9a712e8..196d7b4 100644
+index c252181..6241ce4 100644
 --- a/teku/build.gradle
 +++ b/teku/build.gradle
 @@ -30,6 +30,7 @@ dependencies {
