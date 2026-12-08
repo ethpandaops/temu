@@ -1,5 +1,5 @@
 diff --git a/build.gradle b/build.gradle
-index 85e68e3..2e93d66 100644
+index 700ea79..b03a3e3 100644
 --- a/build.gradle
 +++ b/build.gradle
 @@ -955,6 +955,28 @@ tasks.register('localDocker') {
@@ -418,7 +418,7 @@ index 08c4734..060cafb 100644
    }
  }
 diff --git a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
-index 7fe4168..cfdbaa6 100644
+index 894a9e7..8b7e8e7 100644
 --- a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 +++ b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 @@ -70,6 +70,7 @@ import tech.pegasys.teku.dataproviders.lookup.BlindedExecutionPayloadProvider;
