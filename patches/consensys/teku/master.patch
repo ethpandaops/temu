@@ -1,8 +1,8 @@
 diff --git a/build.gradle b/build.gradle
-index 700ea79..b03a3e3 100644
+index b13f6c9..836670a 100644
 --- a/build.gradle
 +++ b/build.gradle
-@@ -955,6 +955,28 @@ tasks.register('localDocker') {
+@@ -953,6 +953,28 @@ tasks.register('localDocker') {
  			from file("${projectDir}/docker/${dockerJdkVariants[0]}/Dockerfile")
  			into(dockerBuildDir)
  		}
@@ -31,7 +31,7 @@ index 700ea79..b03a3e3 100644
  		system.executor.exec {
  			def image = "${localDockerImage}:${dockerBuildVersion}-${dockerJdkVariants[0]}${commitHashTag}"
  			workingDir dockerBuildDir
-@@ -996,6 +1018,28 @@ tasks.register('distDocker')  {
+@@ -994,6 +1016,28 @@ tasks.register('distDocker')  {
  	doLast {
  		def includeCommitHashInDockerTag = project.hasProperty('includeCommitHashInDockerTag') && project.property('includeCommitHashInDockerTag').toBoolean()
  		def commitHashTag = includeCommitHashInDockerTag ? '-' + gitCommitHashShort() : ''
