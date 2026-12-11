@@ -1,5 +1,5 @@
 diff --git a/build.gradle b/build.gradle
-index b13f6c9..836670a 100644
+index 9cccc1f..35ad9bd 100644
 --- a/build.gradle
 +++ b/build.gradle
 @@ -953,6 +953,28 @@ tasks.register('localDocker') {
