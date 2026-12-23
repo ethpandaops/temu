@@ -1,5 +1,5 @@
 diff --git a/build.gradle b/build.gradle
-index 0eebea6..9ab8786 100644
+index 61a0ef4..873e525 100644
 --- a/build.gradle
 +++ b/build.gradle
 @@ -953,6 +953,28 @@ tasks.register('localDocker') {
@@ -418,7 +418,7 @@ index 08c4734..060cafb 100644
    }
  }
 diff --git a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
-index 962ce90..532b96d 100644
+index bc93d10..8599800 100644
 --- a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 +++ b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 @@ -71,6 +71,7 @@ import tech.pegasys.teku.dataproviders.lookup.BlindedExecutionPayloadProvider;
@@ -429,7 +429,7 @@ index 962ce90..532b96d 100644
  import tech.pegasys.teku.ethereum.events.ExecutionClientEventsChannel;
  import tech.pegasys.teku.ethereum.events.SlotEventsChannel;
  import tech.pegasys.teku.ethereum.execution.types.Eth1Address;
-@@ -2198,6 +2199,9 @@ public class BeaconChainController extends Service implements BeaconChainControl
+@@ -2202,6 +2203,9 @@ public class BeaconChainController extends Service implements BeaconChainControl
        return;
      }
  
@@ -439,7 +439,7 @@ index 962ce90..532b96d 100644
      DiscoveryConfig discoveryConfig = beaconConfig.p2pConfig().getDiscoveryConfig();
      final Optional<Integer> maybeUdpPort =
          discoveryConfig.isDiscoveryEnabled()
-@@ -2824,6 +2828,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
+@@ -2833,6 +2837,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
          genesisState.getGenesisTime());
    }
  
