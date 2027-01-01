@@ -1,5 +1,5 @@
 diff --git a/build.gradle b/build.gradle
-index 4878096..35507d0 100644
+index e897b0f..01c494e 100644
 --- a/build.gradle
 +++ b/build.gradle
 @@ -953,6 +953,28 @@ tasks.register('localDocker') {
@@ -261,7 +261,7 @@ index 0000000..42a70a4
 +  }
 +}
 diff --git a/networking/eth2/src/main/java/tech/pegasys/teku/networking/eth2/gossip/topics/topichandlers/Eth2TopicHandler.java b/networking/eth2/src/main/java/tech/pegasys/teku/networking/eth2/gossip/topics/topichandlers/Eth2TopicHandler.java
-index f1f58b5..b0babd5 100644
+index 009fe65..db853fd 100644
 --- a/networking/eth2/src/main/java/tech/pegasys/teku/networking/eth2/gossip/topics/topichandlers/Eth2TopicHandler.java
 +++ b/networking/eth2/src/main/java/tech/pegasys/teku/networking/eth2/gossip/topics/topichandlers/Eth2TopicHandler.java
 @@ -23,6 +23,9 @@ import java.util.function.Supplier;
@@ -274,7 +274,7 @@ index f1f58b5..b0babd5 100644
  import tech.pegasys.teku.infrastructure.async.AsyncRunner;
  import tech.pegasys.teku.infrastructure.async.SafeFuture;
  import tech.pegasys.teku.infrastructure.bytes.Bytes4;
-@@ -200,6 +203,22 @@ public class Eth2TopicHandler<MessageT extends SszData> implements TopicHandler
+@@ -204,6 +207,22 @@ public class Eth2TopicHandler<MessageT extends SszData> implements TopicHandler
                    .process(deserialized, message.getArrivalTimestamp())
                    .thenApply(
                        internalValidation -> {
@@ -418,7 +418,7 @@ index 08c4734..060cafb 100644
    }
  }
 diff --git a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
-index ead3f5c..ce4e146 100644
+index b9a08a5..e278c04 100644
 --- a/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 +++ b/services/beaconchain/src/main/java/tech/pegasys/teku/services/beaconchain/BeaconChainController.java
 @@ -71,6 +71,7 @@ import tech.pegasys.teku.dataproviders.lookup.BlindedExecutionPayloadProvider;
@@ -439,7 +439,7 @@ index ead3f5c..ce4e146 100644
      DiscoveryConfig discoveryConfig = beaconConfig.p2pConfig().getDiscoveryConfig();
      final Optional<Integer> maybeUdpPort =
          discoveryConfig.isDiscoveryEnabled()
-@@ -2839,6 +2843,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
+@@ -2843,6 +2847,44 @@ public class BeaconChainController extends Service implements BeaconChainControl
          genesisState.getGenesisTime());
    }
  
